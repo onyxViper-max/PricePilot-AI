@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+# Node
+extension/node_modules/
+# Local data — never commit or ship
+*.db
+*.db-wal
+*.db-shm
+*.db.bak-*
+.env
+session.json
+pages/
+backend/validation/report.*
+# Credentials: agent browser profile, storage states, agent config with tokens
+.pricepilot/
+amazon-profile/
+*storage_state*.json
+config.json
